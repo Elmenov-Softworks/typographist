@@ -1,3 +1,10 @@
+## 1.0.4 (2026-12-24)
+
+### Changes
+
+- Bump vite from 8.3.4 to 8.4.4 ([#19](https://github.com/Elmenov-Softworks/typographist/pull/19))
+- Bump seroval from 1.6.9 to 1.6.12 ([#17](https://github.com/Elmenov-Softworks/typographist/pull/17))
+
 ## 1.0.3 (2026-10-30)
 
 ### Changes
