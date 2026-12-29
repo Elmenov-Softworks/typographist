@@ -1,3 +1,9 @@
+## 1.0.6 (2026-12-29)
+
+### Changes
+
+- Bump postcss-selector-parser from 7.1.6 to 7.2.1 ([#20](https://github.com/Elmenov-Softworks/typographist/pull/20))
+
 ## 1.0.5 (2026-12-29)
 
 ### Changes
