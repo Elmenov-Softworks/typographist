@@ -1,3 +1,9 @@
+## 1.0.5 (2026-12-29)
+
+### Changes
+
+- Bump cross-spawn from 7.0.6 to 7.1.2 ([#18](https://github.com/Elmenov-Softworks/typographist/pull/18))
+
 ## 1.0.4 (2026-12-24)
 
 ### Changes
