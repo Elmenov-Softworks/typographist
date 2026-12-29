@@ -1,33 +1,33 @@
 {
-  "source": "5a5d7742dd973aa07700a800be5e511528e1c1bc",
-  "previousVersion": "1.0.3",
-  "version": "1.0.4",
+  "source": "587f1e0604045a98f4dbb93c86eef673739ca127",
+  "previousVersion": "1.0.4",
+  "version": "1.0.5",
   "request": null,
   "packages": [
     {
       "project": "typographist",
       "name": "@elmenov-softworks/typographist",
-      "integrity": "sha512-xxmKbftxOFQPNolKQqr0kUWsxhrJRvgVlA/7tpl9QjQaAXV6Va8JBbEO8Wq7rwV/VRj099A8kcfC3kh8bYrZjw=="
+      "integrity": "sha512-2+8vaeV1MMSCOtJ3k1dhUM4eS1NW2BxOKw7FkkE9oFXHQFnuoqDl1+mffCVkLii1UFrjIXroabWdKBMVDtkkAg=="
     },
     {
       "project": "typographist-vue",
       "name": "@elmenov-softworks/typographist-vue",
-      "integrity": "sha512-QoZyzTwoKhLBEHKD1dzPa7PPvpZ/9kHiBxtYIgkK2IOwvQRBO4mkMYULZz38+3RIdtpMqDwVtSAgKJvUGsjzWA=="
+      "integrity": "sha512-/Lm7HbLcnzhblcSCnetVlsoA0fdEslbE+Uo/xYGVDWDhVEDFpl5UNhvLIsiK4HTQtCBs/I+J9vrOcOONoe1LOQ=="
     },
     {
       "project": "typographist-react",
       "name": "@elmenov-softworks/typographist-react",
-      "integrity": "sha512-imFb+kjDov5l5FL8O+lVzVdW4J2ZSbbI4yAEZQxJgt6H7iymFHWpCcEl1TzLWGu1Nso0PVIlh0iVU0PKwrgP+g=="
+      "integrity": "sha512-GpUvUmb29AUs8uPiT5tNE2rEokZgZjwfDCfBb8M6mFABMZlA+waolpf7hQqtPilx83tUures3PEPIoYnDkZKGQ=="
     },
     {
       "project": "typographist-solid",
       "name": "@elmenov-softworks/typographist-solid",
-      "integrity": "sha512-etidiiB1DoYkkn2OZjMjhikkwNOwZibxv6lQEzAkNzvkpXW2SkYRfZ01sfUuTvrH8evaf2afsV7hnyqq5k5WCQ=="
+      "integrity": "sha512-ukjGNnnQVoGyjMJoWQS1AX3YyRTmR1GtMN/pUKb95tBsh3YcgOGCR2DTFbJW7DjBIxSAfay1RPU3WdnoBbs4xg=="
     },
     {
       "project": "rules-transformer",
       "name": "@elmenov-softworks/rules-transformer",
-      "integrity": "sha512-lvHnbt61w0Q4WGnwAAZrBfgtpppjXTCXryyfauNrifmwS55fBQn7ZSdhAIELwPs/Ctea1bE/k2PCQ3lJFiV2Vw=="
+      "integrity": "sha512-wyNtC0evy7GQOJzgvfoLVosZDnrUeed1uiOQycB+g79GtkDrZo2n03TM+kqZOJIYxUSGCSUR2LsNtbURcgDsqw=="
     }
   ]
 }
